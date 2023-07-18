@@ -294,7 +294,8 @@
 
 显示该课程下所有的习题，如图10-1。
 
-![图10-1](https://user-images.githubusercontent.com/45061487/220812371-74f37d0f-a2c0-457b-814b-b33b062020ed.png)
+
+![图10-1](https://github.com/OpenDBT/open-dbt/assets/45061487/01e1d242-3d7e-4d79-be44-3de097b75b2c)
 
 图10-1
 
@@ -303,7 +304,10 @@
 移动：可将题目移动到文件夹中进行归类
 
 复制：可复制题目，复制后显示XXX_副本  
+
 删除：删除题目
+
+练习题设置：可将题目设置为练习题或非练习题（默认设置为练习题）设置为练习题后学生端在线练习功能可练习该题目，若设置为非练习题学生端在线练习题中不显示该习题。
 
 ## 新建文件夹
 
@@ -319,29 +323,47 @@
 
 ## 创建题目
 
-点击创建题目，通过头部题型切换创建6种题型（单选题、多选题、判断题、填空题、简答题、sql编程题）
+点击创建题目，通过头部题型切换创建6种题型（单选题、多选题、判断题、填空题、简答题、DMLsql编程题、DDLsql编程题、DDL视图编程题、DDL函数编程题、DDL触发器编程题）
 
-![图10-4-1](https://user-images.githubusercontent.com/45061487/220812396-fc9bae31-c579-4338-a0bb-33fc0c334039.png)
+![图10-4-1](https://github.com/OpenDBT/open-dbt/assets/45061487/574daf03-ac8d-4190-9f9b-159b186ced73)
+
 
 图10-4-1
 
-![图10-4-2](https://user-images.githubusercontent.com/45061487/220812404-acb817a7-7719-4321-848b-c547cc958d5b.png)
+![图10-4-2](https://github.com/OpenDBT/open-dbt/assets/45061487/3bd92c82-dee7-48db-add7-7a29c9820c7c)
+
 
 图10-4-2
 
-![图10-4-3](https://user-images.githubusercontent.com/45061487/220812413-a2c946e9-9dde-48ee-a687-9a52c76f651d.png)
+![图10-4-3](https://github.com/OpenDBT/open-dbt/assets/45061487/c5a3d6eb-2f6c-43f6-8870-ba8f088d4b00)
 
 图10-4-3
-![图10-4-4](https://user-images.githubusercontent.com/45061487/220812419-68f197f2-1fd7-4ae2-bf8a-1e40e16d9841.png)
+![图10-4-4](https://github.com/OpenDBT/open-dbt/assets/45061487/8f1bb35b-1deb-4cb8-bb5d-4b8445798821)
 
 图10-4-4
-![图10-4-5](https://user-images.githubusercontent.com/45061487/220812424-eee992d0-7084-4798-8493-bb5bceca47ca.png)
+![图10-4-5](https://github.com/OpenDBT/open-dbt/assets/45061487/e8afde6f-c0e9-41b8-9c13-54fb1329f119)
 
 图10-4-5
 
-![图10-4-6](https://user-images.githubusercontent.com/45061487/220812428-08cccca6-0aee-4a17-b26c-0852d5fdf560.png)
+![图10-4-6](https://github.com/OpenDBT/open-dbt/assets/45061487/2017d11c-259c-422e-a515-d815111c7ca4)
 
 图10-4-6
+
+![图10-4-7](https://github.com/OpenDBT/open-dbt/assets/45061487/6290b154-88f1-451e-ad56-16718f4f03f6)
+
+图10-4-7
+
+![图10-4-8](https://github.com/OpenDBT/open-dbt/assets/45061487/ee1e59e1-4362-4ab8-ba60-636d1031d9a6)
+
+图10-4-8
+
+![图10-4-9](https://github.com/OpenDBT/open-dbt/assets/45061487/183829f6-5cde-4de9-9b30-dad16ef63077)
+
+图10-4-9
+
+![图10-4-10](https://github.com/OpenDBT/open-dbt/assets/45061487/1c161f2d-e508-47c7-b2af-23bbf522ca13)
+
+图10-4-10
 
 添加选项：点击添加选项可增加一个选项填写框。
 
@@ -349,9 +371,9 @@
 
 关联知识点：该题目关联的知识点点击后选择知识点后确定即可，如图10-4-7.
 
-![图10-4-7](https://user-images.githubusercontent.com/45061487/220812437-6c6e484c-1401-459e-b8f8-f4ca1d908c46.png)
+![图10-4-11](https://github.com/OpenDBT/open-dbt/assets/45061487/88f3659a-b490-4a55-b86d-dd861766bec2)
 
-图10-4-7
+图10-4-11
 
 难易程度：选择题目的难易程度：简单、一般、困难
 
@@ -360,6 +382,32 @@
 题目场景：针对sql题场景初始化
 
 测试运行：测试查看该查案的返回结果
+
+生成描述：DDLsql题目校验设置好后可通过生成描述生成题目描述
+
+生成答案：DDLsql题目校验设置好后可通过生成答案生成题目答案
+
+校验设置：选中题目场景后会自动提取该场景中的表信息（表名、字段、约束、外键、索引、序列）出题人可在此基础上通过删除、修改、新增来设定题目校验
+
+重命名：校验设置中可对表名进行修改设定
+
+新建表：可设定新增表校验，新增表校验中还可设定新增字段等其他属性
+
+恢复表：可对已设置的校验恢复到初始状态
+
+删除表：可设定删除表校验
+
+新增字段：可设定新增字段校验
+
+一键恢复：可恢复当前属性下的所有校验设定到初始状态
+
+编辑：可对相应属性做修改设定
+
+恢复：可恢复当前属性当前条目到初始状态
+
+删除：可设定当前条目删除校验
+
+题目场景：选中场景后会出现三个图标按钮，其中第一个图标按钮可查看当前选中的场景，第二个按钮可编辑当前选中的按钮，第三个按钮可新增一条场景
 
 答案解析、题目描述可添加文字或图片
 
@@ -382,6 +430,8 @@ Sql题目的初始化。
 图10-5-1
 
 # 作业
+
+通过添加作业在作业库中新建作业模板，作业模板创建完成后可发布到不同班级或班级内的学生，发布完成后可在作业列表查看作业发布情况和答题情况。
 
 ## 作业库
 
@@ -586,3 +636,19 @@ Sql题目的初始化。
 ![图11-3-3](https://user-images.githubusercontent.com/45061487/220812692-4e9a1b6c-1176-485d-8364-6dece9ab53d6.png)
 
 图11-3-3
+
+# 练习
+
+学生端练习模块，显示的是教师端设置为练习题的所有题目根据知识点进行分类，未分类的自动分配到未分组中，学生可根据不同知识点进行在线练习。练习完成后在统计中对每个习题做了统计分析。
+
+通过“重置”按钮可对自己的练习情况进行一键重置，然后重新练习。
+
+![图12-1-1](https://github.com/OpenDBT/open-dbt/assets/45061487/ecde58e7-914a-4c33-8e5c-f8c6cdb5cffb)
+
+# 统计
+
+对练习题的答题情况进行统计分析
+
+![图13-1-1](https://github.com/OpenDBT/open-dbt/assets/45061487/63b1a482-2a5f-4b81-b80f-e8c9486e5bb5)
+
+![图13-1-2](https://github.com/OpenDBT/open-dbt/assets/45061487/fd23f671-2b2f-4200-91ff-3a58d27ed0a7)

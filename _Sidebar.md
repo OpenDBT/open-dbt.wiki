@@ -1,0 +1,7 @@
+![数据库实训平台使用手册2023-12-21_01](https://github.com/OpenDBT/open-dbt/assets/45061487/d7699829-c2da-44e3-9849-f153439208a6)
+![数据库实训平台使用手册2023-12-21_02](https://github.com/OpenDBT/open-dbt/assets/45061487/551964fb-12fd-4ca5-8712-0f5b415e09aa)
+![数据库实训平台使用手册2023-12-21_03](https://github.com/OpenDBT/open-dbt/assets/45061487/c73353e2-d208-426f-b190-aeaab1532091)
+![数据库实训平台使用手册2023-12-21_04](https://github.com/OpenDBT/open-dbt/assets/45061487/d6a691b9-f39e-4014-9c2e-b7a60db13092)
+![数据库实训平台使用手册2023-12-21_05](https://github.com/OpenDBT/open-dbt/assets/45061487/669db099-2580-4a72-a098-46529f849ff8)
+![数据库实训平台使用手册2023-12-21_06](https://github.com/OpenDBT/open-dbt/assets/45061487/03179de2-c14f-46e4-aec8-0053e4ecdc00)
+![数据库实训平台使用手册2023-12-21_07](https://github.com/OpenDBT/open-dbt/assets/45061487/d5ca4611-ad2b-41aa-af7e-96b03c64078e)
